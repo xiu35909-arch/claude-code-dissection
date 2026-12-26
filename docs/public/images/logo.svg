@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="cc-logo-title cc-logo-desc">
+  <title id="cc-logo-title">拆解 Claude Code</title>
+  <desc id="cc-logo-desc">播放头与三行代码：像拉片一样拆解 Claude Code</desc>
+  <rect x="1" y="1" width="62" height="62" rx="16" fill="#1B1815"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="15.5" fill="none" stroke="#F5EDE4" stroke-opacity="0.12"/>
+  <rect x="16" y="15" width="5" height="34" rx="2.5" fill="#F5EDE4"/>
+  <rect x="27" y="17" width="23" height="5.5" rx="2.75" fill="#F5EDE4"/>
+  <rect x="27" y="29" width="16" height="5.5" rx="2.75" fill="#F5EDE4" fill-opacity="0.55"/>
+  <rect x="27" y="41" width="21" height="5.5" rx="2.75" fill="#F0714A"/>
+  <circle cx="48" cy="23" r="3" fill="#F0714A"/>
+</svg>

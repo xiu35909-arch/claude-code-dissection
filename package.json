@@ -1,0 +1,48 @@
+{
+  "name": "claude-code-dissection",
+  "version": "1.0.0",
+  "description": "拆解 Claude Code：像拉片一样，读懂一个 AI Agent 的操作系统。20 篇 · 177 节 · 600+ 图表 · 8 个实战 Lab。",
+  "type": "module",
+  "license": "MIT",
+  "author": "小貅 (xiu35909-arch)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiu35909-arch/claude-code-dissection.git"
+  },
+  "homepage": "https://xiu35909-arch.github.io/claude-code-dissection/",
+  "bugs": {
+    "url": "https://github.com/xiu35909-arch/claude-code-dissection/issues"
+  },
+  "keywords": [
+    "claude-code",
+    "ai-agent",
+    "agent-architecture",
+    "vitepress",
+    "chinese",
+    "guide",
+    "prompt-caching",
+    "mcp",
+    "hooks",
+    "skills"
+  ],
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "docs:pdf": "node scripts/build-pdf.mjs",
+    "stats": "node scripts/stats.mjs",
+    "check": "node scripts/check.mjs",
+    "check:all": "npm run check && npm run docs:build"
+  },
+  "devDependencies": {
+    "markdown-it": "^14.1.1",
+    "markdown-it-anchor": "^9.2.0",
+    "mermaid": "^11.14.0",
+    "puppeteer-core": "^24.40.0",
+    "vitepress": "^1.6.4",
+    "vitepress-plugin-mermaid": "^2.0.17"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
